@@ -28,9 +28,6 @@
       <a href="#getting-started">Getting Started</a>
     </li>
     <li>
-    <a href="#downloading-a-single-directory">Downloading A Single Directory</a>
-    </li>
-    <li>
       <a href="#contributing">Contributing</a>
     </li>
   </ol>
@@ -54,29 +51,12 @@ This repo contains example and sample projects, each in their own directory.
 
 Each directory within this repo will have a `README.md` that details everything you need to run the sample.
 
-## Downloading A Single Directory
+Clone the repo and enter the directory of the sample you want. For example, to set up `ultimate-nft-repo`, which uses `yarn` and needs Node.js 16:
 
 ```sh
-# Create a directory, and enter it
-mkdir smart-contract-examples && cd smart-contract-examples
-
-# Initialize a Git repository
-git init
-
-# Add this repository as a remote origin
-git remote add -f origin https://github.com/smartcontractkit/smart-contract-examples/
-
-# Enable the tree check feature
-git config core.sparseCheckout true
-
-# Create the spare-checkout file with the value
-# the directory you wish to download
-#
-# Use the name of the directory as 'REPLACE_ME'
-echo 'REPLACE_ME' >> .git/info/sparse-checkout
-
-## Download with pull
-git pull origin master
+git clone https://github.com/smartcontractkit/smart-contract-examples.git
+cd smart-contract-examples/ultimate-nft-repo
+yarn
 ```
 
 <!-- CONTRIBUTING -->
